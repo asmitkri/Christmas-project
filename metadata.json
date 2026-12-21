@@ -1,0 +1,6 @@
+{
+  "name": "Light Up the Tree",
+  "description": "An interactive Christmas tree web experience featuring glowing light modes, clickable ornaments with holiday messages, a celebratory star topper, falling snow, an interactive gift box, and a live Christmas countdown.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
